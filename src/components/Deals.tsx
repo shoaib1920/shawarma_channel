@@ -20,7 +20,7 @@ export default function Deals() {
               Exclusive Savings
             </span>
             <h2 className="text-4xl md:text-6xl font-serif font-black text-primary mb-6 leading-tight">
-              Best Value <span className="italic-serif text-action underline decoration-accent/30 underline-offset-8">Deals</span> in Karachi
+              Best Value <span className="italic-serif text-action underline decoration-accent/30 underline-offset-8">Deals</span> in Lahore
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
               Get these deals only when you order directly from us. 

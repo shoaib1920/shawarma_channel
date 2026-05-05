@@ -6,8 +6,8 @@ export default function About() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>About Us | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Learn about Shah Jee Restaurant's 30-year journey of serving authentic Pakistani food in Karachi. Our passion, our kitchen, and our community." />
+        <title>About Us | Shawarma Channel Lahore</title>
+        <meta name="description" content="Learn about Shawarma Channel Lahore, our direct-order shawarma kitchen serving fresh rolls, zingers, and fries across Lahore." />
       </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -17,13 +17,13 @@ export default function About() {
             transition={{ duration: 0.6 }}
           >
             <span className="text-accent font-bold uppercase tracking-widest text-xs mb-4 block">
-              About Shah Jee Restaurant
+              About Shawarma Channel
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-black text-primary mb-6">
               Our Story
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Authentic Pakistani food since 1995. Family recipes, fresh ingredients, and a passion for serving Karachi.
+              Fresh shawarma, crispy paratha rolls, and zinger favorites made daily in Lahore. Our passion is fast, flavorful food you can order directly.
             </p>
           </motion.div>
         </div>
@@ -38,7 +38,7 @@ export default function About() {
             className="relative"
           >
             <img
-              src="https://picsum.photos/seed/restaurant/800/1000"
+              src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFnENnVSvDZgY7LMHGmyCD69_KaVsOl3Fhkg2l1rDcqUqwkPwLDyKJftu9Oru_Dlo5cpdkDGZR8ez6RlUHFPM7mW1yDijxt0EK_xcGUX3vJ6kN0NBHwNupDx3pcNsvKc3_aS3VAGLccqKvk=s1360-w1360-h1020-rw"
               alt="Restaurant Interior"
               className="w-full h-full object-cover rounded-[40px] shadow-2xl border-4 border-accent/20"
               referrerPolicy="no-referrer"
@@ -57,14 +57,14 @@ export default function About() {
             className="space-y-8"
           >
             <h2 className="text-4xl font-serif font-black text-primary leading-tight">
-              Karachi's Authentic <br />
-              <span className="text-accent italic">Food Institution.</span>
+              Lahore's Bold <br />
+              <span className="text-accent italic">Shawarma Kitchen.</span>
             </h2>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Shah Jee Restaurant is a proud Karachi food institution. After years of feeding customers through third-party platforms and watching commissions eat into profits, Shah Jee has taken back control. 
+              Shawarma Channel is Lahore's direct-order shawarma kitchen. We cut out the apps and cook every roll, burger, and fry with confidence and speed.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
-              This website is our direct line to the people of Karachi — no middleman, no commission, just great food and real connection. We believe in fresh ingredients, traditional recipes, and the smoky aroma of real BBQ.
+              This website is your direct line to Lahore's freshest shawarma flavors — no middleman, no commission, just fast delivery and delicious food.
             </p>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-8">
@@ -106,7 +106,7 @@ export default function About() {
                 <div className="w-20 h-20 rounded-full bg-accent text-primary flex items-center justify-center font-black text-3xl font-serif mb-4 shadow-xl">
                   S
                 </div>
-                <h4 className="text-xl font-serif font-black text-accent uppercase tracking-widest">Shah Jee</h4>
+                <h4 className="text-xl font-serif font-black text-accent uppercase tracking-widest">Shawarma Channel</h4>
                 <p className="text-xs font-bold text-gray-400 uppercase tracking-widest">Founder & Head Chef</p>
               </div>
             </motion.div>
@@ -118,7 +118,7 @@ export default function About() {
           {[
             { title: 'Our Philosophy', desc: 'Fresh ingredients, no shortcuts, halal, authentic recipes. We cook every dish as if it were for our own family.', icon: Heart },
             { title: 'Our Kitchen', desc: 'Clean, professional, and full of passion. We maintain the highest standards of hygiene and quality.', icon: Utensils },
-            { title: 'Community', desc: 'How Shah Jee feeds Karachi. We are proud to be part of this vibrant city and its food culture.', icon: Users },
+            { title: 'Community', desc: 'How Shawarma Channel feeds Lahore. We are proud to be part of this city and its food culture.', icon: Users },
           ].map((item, index) => (
             <motion.div
               key={item.title}

@@ -13,13 +13,14 @@ export default function Contact() {
     setTimeout(() => setFormStatus('sent'), 1500);
   };
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shah+Jee+Restaurant`;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shawarma+Channel`;
+  const googleMapEmbedUrl = `https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Contact Us | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Get in touch with Shah Jee Restaurant Karachi. Order via WhatsApp, call us, or visit our location in Gulshan-e-Iqbal." />
+        <title>Contact Us | Shawarma Channel Lahore</title>
+        <meta name="description" content="Get in touch with Shawarma Channel Lahore. Order via WhatsApp or phone, visit our location, and skip delivery app fees." />
       </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -35,7 +36,7 @@ export default function Contact() {
               Get in Touch
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Order directly via WhatsApp or phone. Get directions, check hours, and skip the delivery apps.
+              Order directly via WhatsApp or phone. Get directions, check hours, and skip the delivery apps for faster delivery.
             </p>
           </motion.div>
         </div>
@@ -185,7 +186,8 @@ export default function Contact() {
         <section className="mb-32">
           <div className="card h-[500px] w-full bg-gray-200 overflow-hidden relative">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115812.8357484307!2d67.0011364!3d24.8607343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e06651d4bbf%3A0x9cf92f44555a0c23!2sKarachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1711550000000!5m2!1sen!2s"
+              title="Shawarma Channel Lahore Location"
+              src={googleMapEmbedUrl}
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -219,9 +221,9 @@ export default function Contact() {
           
           <div className="space-y-6">
             {[
-              { q: 'Does Shah Jee Restaurant deliver in Karachi?', a: 'Yes! We deliver directly across Karachi. Just WhatsApp us your order and address and we\'ll confirm delivery time and charges.' },
+              { q: 'Does Shawarma Channel deliver in Lahore?', a: 'Yes! We deliver directly across Lahore. Just WhatsApp us your order and address and we\'ll confirm delivery time and charges.' },
               { q: 'Why should I order directly instead of using foodpanda?', a: 'When you order directly, you get better prices, faster service, and exclusive deals that aren\'t available on third-party apps. Plus, your money goes directly to us — not to a commission.' },
-              { q: 'Is the food at Shah Jee Restaurant halal?', a: '100% halal. All our meat is sourced from certified halal suppliers. We are committed to providing halal food for all our customers.' },
+              { q: 'Is the food at Shawarma Channel halal?', a: '100% halal. All our meat is sourced from certified halal suppliers. We are committed to providing halal food for all our customers.' },
               { q: 'What payment methods are accepted?', a: 'We accept cash on delivery and bank transfer. Confirm at time of ordering via WhatsApp.' },
             ].map((faq, index) => (
               <motion.div

@@ -3,53 +3,40 @@ import { motion } from 'motion/react';
 import { Utensils, Flame, Soup, WrapText, Pizza, Coffee, Cake, Heart, ChevronRight } from 'lucide-react';
 
 const CATEGORIES = [
-  { 
-    name: 'Pakistani Mains', 
-    icon: Utensils, 
+  {
+    name: 'Quesadillas',
+    icon: Utensils,
     color: 'bg-primary',
-    image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&q=80&w=600',
+    image: 'https://www.dontgobaconmyheart.co.uk/wp-content/uploads/2019/07/ground-beef-quesadillas-2.jpg',
     span: 'md:col-span-2 md:row-span-2'
   },
-  { 
-    name: 'BBQ Corner', 
-    icon: Flame, 
+  {
+    name: 'Zinger',
+    icon: Flame,
     color: 'bg-action',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600',
+    image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&q=80&w=600',
     span: 'md:col-span-1 md:row-span-1'
   },
-  { 
-    name: 'Chinese Corner', 
-    icon: Soup, 
+  {
+    name: 'Fries',
+    icon: Soup,
     color: 'bg-accent',
-    image: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&q=80&w=600',
+    image: 'https://thecookingfoodie.com/wp-content/uploads/2020/05/IMG_8514-22.jpg',
     span: 'md:col-span-1 md:row-span-1'
   },
-  { 
-    name: 'Rolls & Wraps', 
-    icon: WrapText, 
+  {
+    name: 'Add Dips',
+    icon: Coffee,
     color: 'bg-primary',
-    image: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&q=80&w=600',
+    image: 'https://yimages360.yellowimages.com/products/2022/09/6336f98ddc62a/1x.jpg',
     span: 'md:col-span-1 md:row-span-2'
   },
-  { 
-    name: 'Parathas', 
-    icon: Pizza, 
+  {
+    name: 'Extras',
+    icon: Pizza,
     color: 'bg-action',
-    image: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=600',
+    image: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=600',
     span: 'md:col-span-1 md:row-span-1'
-  },
-  { 
-    name: 'Desserts', 
-    icon: Cake, 
-    color: 'bg-accent',
-    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&q=80&w=600',
-    span: 'md:col-span-1 md:row-span-1'
-  },
-  { 
-    name: 'Beverages', 
-    icon: Coffee, 
-    color: 'bg-primary',
-    image: 'https://images.unsplash.com/photo-1499638673689-79a0b5115d87?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmV2ZXJhZ2VzfGVufDB8fDB8fHww'
   },
 ];
 

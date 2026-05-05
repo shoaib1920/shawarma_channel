@@ -14,7 +14,7 @@ export default function Reviews() {
             transition={{ duration: 0.6 }}
           >
             <span className="text-accent font-bold uppercase tracking-widest text-xs mb-4 block">
-              What Karachi Says About Shah Jee
+              Real Reviews from Lahore
             </span>
             <h2 className="text-4xl md:text-5xl font-serif font-black text-primary mb-6">
               Real Food, Real Reviews
@@ -61,7 +61,7 @@ export default function Reviews() {
                     {review.name}
                   </h4>
                   <p className="text-xs font-bold text-gray-400 uppercase tracking-widest">
-                    {review.area}, Karachi
+                    {review.area}, Lahore
                   </p>
                 </div>
               </div>

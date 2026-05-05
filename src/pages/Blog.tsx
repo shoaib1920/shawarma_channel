@@ -6,15 +6,15 @@ import { Helmet } from 'react-helmet-async';
 const POSTS = [
   {
     id: 'p1',
-    title: 'Best Malai Boti in Karachi — What Makes Ours Different',
-    excerpt: 'Discover the secret behind our creamy, melt-in-your-mouth Malai Boti that has Karachi talking.',
+    title: 'Best Shawarma Rolls in Lahore — What Makes Ours Different',
+    excerpt: 'Discover the secret behind our juicy, flavorful shawarma rolls that have Lahore craving more.',
     date: 'March 25, 2026',
-    author: 'Shah Jee',
+    author: 'Shawarma Channel',
     category: 'Food Stories'
   },
   {
     id: 'p2',
-    title: 'How to Order Food in Karachi Without Paying App Commission',
+    title: 'How to Order Food in Lahore Without Paying App Commission',
     excerpt: 'Save money and get fresher food by ordering directly. We explain why the middleman isn\'t always better.',
     date: 'March 20, 2026',
     author: 'Admin',
@@ -25,7 +25,7 @@ const POSTS = [
     title: 'What is Talbina? The Sunnah Superfood on Our Menu',
     excerpt: 'Learn about the health benefits of this traditional barley-based dish and why we added it to our menu.',
     date: 'March 15, 2026',
-    author: 'Shah Jee',
+    author: 'Shawarma Channel',
     category: 'Healthy Food'
   }
 ];
@@ -34,8 +34,8 @@ export default function Blog() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Food Stories & Blog | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Read about Karachi's food culture, our secret recipes, and tips for the best dining experience at Shah Jee Restaurant." />
+        <title>Food Stories & Blog | Shawarma Channel Lahore</title>
+        <meta name="description" content="Read about Lahore's food culture, our shawarma recipes, and tips for the best dining experience at Shawarma Channel." />
       </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -45,13 +45,13 @@ export default function Blog() {
             transition={{ duration: 0.6 }}
           >
             <span className="text-accent font-bold uppercase tracking-widest text-xs mb-4 block">
-              Shah Jee Food Stories
+              Shawarma Channel Food Stories
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-black text-primary mb-6">
               Our Blog
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Insights into Karachi's food culture, our secret recipes, and tips for the best dining experience.
+              Insights into Lahore's food culture, our shawarma recipes, and tips for the best dining experience.
             </p>
           </motion.div>
         </div>

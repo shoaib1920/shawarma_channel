@@ -6,13 +6,13 @@
   --font-serif: "Playfair Display", serif;
   --font-mono: "JetBrains Mono", monospace;
   
-  --color-primary: #1B4332; /* Deep Forest Green */
-  --color-accent: #F4A20A;  /* Saffron Gold */
-  --color-action: #C0392B;  /* Chilli Red */
-  --color-paper: #FDF6EC;   /* Warm Cream */
-  --color-ink: #1C1C1C;     /* Rich Charcoal */
-  --color-gold: #D4AF37;
-  --color-olive: #5A5A40;
+  --color-primary: #2B2D31; /* Charcoal */
+  --color-accent: #E56E1A;  /* Warm Orange */
+  --color-action: #D14410;  /* Bold Shawarma */
+  --color-paper: #F8EFE1;   /* Cream */
+  --color-ink: #1F2327;     /* Deep Charcoal */
+  --color-gold: #D99A3F;
+  --color-olive: #8A5A36;
 }
 
 @layer base {
@@ -26,19 +26,23 @@
 
 @layer components {
   .btn-primary {
-    @apply bg-primary text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-lg hover:shadow-primary/20;
+    @apply bg-accent text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-xl hover:shadow-accent/30;
   }
 
   .btn-accent {
-    @apply bg-accent text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-lg hover:shadow-accent/20;
+    @apply bg-action text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-xl hover:shadow-action/30;
   }
 
   .btn-action {
-    @apply bg-action text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-lg hover:shadow-action/20;
+    @apply bg-primary text-white px-8 py-4 rounded-full font-bold transition-all hover:scale-105 active:scale-95 shadow-xl hover:shadow-primary/30;
+  }
+
+  .card {
+    @apply bg-white rounded-[32px] overflow-hidden shadow-lg border border-black/5 transition-all hover:-translate-y-2 hover:shadow-2xl;
   }
 
   .card-premium {
-    @apply bg-white rounded-[32px] overflow-hidden shadow-sm border border-black/5 transition-all hover:shadow-2xl hover:-translate-y-2;
+    @apply bg-white rounded-[32px] overflow-hidden shadow-lg border border-black/5 transition-all hover:shadow-2xl hover:-translate-y-2;
   }
 
   .glass {

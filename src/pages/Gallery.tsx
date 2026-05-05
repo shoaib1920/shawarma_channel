@@ -16,8 +16,8 @@ export default function Gallery() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Gallery | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="View our delicious Pakistani food gallery. Real photos of our BBQ, Karahi, and more." />
+        <title>Gallery | Shawarma Channel Lahore</title>
+        <meta name="description" content="Explore Shawarma Channel's gallery of fresh rolls, zingers, and crispy fries served in Lahore." />
       </Helmet>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

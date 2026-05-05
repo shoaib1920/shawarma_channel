@@ -7,13 +7,11 @@ import { Helmet } from 'react-helmet-async';
 
 const CATEGORIES = [
   'All',
-  'Pakistani Mains',
-  'BBQ Corner',
-  'Chinese Corner',
-  'Rolls & Wraps',
-  'Desserts',
-  'Beverages',
-  'Healthy Food',
+  'Zinger',
+  'Quesadillas',
+  'Fries',
+  'Add Dips',
+  'Extras',
 ];
 
 export default function Menu() {
@@ -39,8 +37,8 @@ export default function Menu() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Menu & Prices | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Explore our full menu of Pakistani BBQ, Karahi, Chinese, and Desserts. View prices and order directly on WhatsApp." />
+        <title>Menu & Prices | Shawarma Channel Lahore</title>
+        <meta name="description" content="Discover our shawarma, zinger rolls, quesadillas, fries, and easy WhatsApp ordering in Lahore." />
       </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -50,14 +48,13 @@ export default function Menu() {
             transition={{ duration: 0.6 }}
           >
             <span className="text-accent font-bold uppercase tracking-widest text-xs mb-4 block">
-              Shah Jee Restaurant Menu & Prices
+              Shawarma Channel Menu & Prices
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-black text-primary mb-6">
-              Our Full Menu
+              Fresh Rolls, Shawarma & Fries
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Authentic flavors, fresh ingredients, and affordable prices. 
-              Order directly on WhatsApp for the best experience.
+              Browse our Lahore favorites and order directly on WhatsApp for fast delivery and the best value.
             </p>
           </motion.div>
         </div>

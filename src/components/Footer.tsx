@@ -3,7 +3,7 @@ import { MessageSquare, Phone, MapPin, Clock, Facebook, Instagram, Twitter } fro
 import { WHATSAPP_NUMBER, PHONE_NUMBER, ADDRESS, OPENING_HOURS } from '../constants';
 
 export default function Footer() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shah+Jee+Restaurant`;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shawarma+Channel`;
 
   return (
     <footer className="bg-primary text-white pt-24 pb-12 border-t border-white/10">
@@ -13,11 +13,11 @@ export default function Footer() {
           <div className="space-y-8">
             <Link to="/" className="flex items-center gap-2">
               <span className="text-3xl font-serif font-black text-white tracking-tighter">
-                SHAH JEE<span className="text-accent">.</span>
+                SHAWARMA CHANNEL<span className="text-accent">.</span>
               </span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
-              Karachi's authentic food institution. Serving fresh BBQ, Karahi, and Chinese directly to your doorstep. No apps, no middleman, just great food.
+              Lahore's hottest shawarma destination. Fresh rolls, zingers, and fries made to order with no apps, no middleman, just bold flavor.
             </p>
             <div className="flex gap-4">
               {[Facebook, Instagram, Twitter].map((Icon, i) => (
@@ -38,7 +38,7 @@ export default function Footer() {
               Quick Links
             </h4>
             <ul className="space-y-4">
-              {['Home', 'Menu', 'Deals', 'Gallery', 'About', 'Blog', 'Contact'].map((link) => (
+              {['Home', 'Menu', 'Deals', 'About', 'Contact'].map((link) => (
                 <li key={link}>
                   <Link
                     to={link === 'Home' ? '/' : `/${link.toLowerCase()}`}
@@ -57,7 +57,7 @@ export default function Footer() {
               Menu Highlights
             </h4>
             <ul className="space-y-4">
-              {['Malai Boti', 'Dum Keema Fry', 'Chicken Karahi', 'Beef Degh', 'Seekh Kabab'].map((item) => (
+              {['Zinger Paratha Roll', 'Zinger Shawarma', 'Chicken Quesadilla', 'Masala Fries', 'Garlic Mayo Dip'].map((item) => (
                 <li key={item}>
                   <Link
                     to="/menu"
@@ -106,7 +106,7 @@ export default function Footer() {
 
         <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-gray-500 text-xs font-bold uppercase tracking-widest">
-            © 2026 Shah Jee Restaurant Karachi. All Rights Reserved.
+            © 2026 Shawarma Channel Lahore. All Rights Reserved.
           </p>
           <div className="flex gap-8">
             <Link to="/terms" className="text-gray-500 hover:text-white text-[10px] font-black uppercase tracking-widest">

@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
-import { MessageSquare, ChevronRight, CheckCircle2, Star, Flame, ArrowRight } from 'lucide-react';
+import { MessageSquare, CheckCircle2, Star, Flame, ArrowRight, Phone } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'motion/react';
-import { WHATSAPP_NUMBER } from '../constants';
+import { WHATSAPP_NUMBER, PHONE_NUMBER } from '../constants';
 
 export default function Hero() {
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shah+Jee+Restaurant`;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%2C+I+want+to+order+from+Shawarma+Channel`;
+  const callUrl = `tel:${PHONE_NUMBER.replace(/\s+/g, '')}`;
   const { scrollY } = useScroll();
   const y1 = useTransform(scrollY, [0, 500], [0, 100]);
   const y2 = useTransform(scrollY, [0, 500], [0, -100]);
@@ -32,28 +33,19 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-action/10 text-action text-xs font-black uppercase tracking-widest mb-8 border border-action/20"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 text-accent text-xs font-black uppercase tracking-widest mb-8 border border-accent/20"
             >
-              <Star size={14} className="fill-action" />
-              Karachi's Favorite Premium BBQ & Mains
+              <Star size={14} className="fill-accent" />
+              Lahore's Favorite Shawarma & Rolls
             </motion.div>
 
             <h1 className="display-large mb-8 text-primary">
-              Taste the <br />
-              <span className="italic-serif text-action">Authentic</span> <br />
-              Karachi <span className="relative inline-block">
-                Heritage
-                <motion.div 
-                  initial={{ width: 0 }}
-                  animate={{ width: '100%' }}
-                  transition={{ delay: 1, duration: 0.8 }}
-                  className="absolute bottom-2 left-0 h-3 bg-accent/30 -z-10" 
-                />
-              </span>
+              Fresh Shawarma &<br />
+              Paratha Rolls in <span className="text-action">Lahore</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-ink/70 mb-12 max-w-lg leading-relaxed font-light">
-              Skip the apps. Skip the commission. Get the freshest <span className="font-bold text-primary">Malai Boti</span> and <span className="font-bold text-primary">Karahi</span> delivered straight from our kitchen to your door.
+              Hot, bold and made to order — from our kitchen to your door. Choose from shawarma wraps, zinger rolls, quesadillas and crispy fries with fast WhatsApp ordering.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-6 mb-16">
@@ -64,22 +56,22 @@ export default function Hero() {
                 className="btn-primary flex items-center justify-center gap-3 text-xl group"
               >
                 <MessageSquare size={24} className="group-hover:rotate-12 transition-transform" />
-                Order on WhatsApp
+                Order Now
               </a>
-              <Link
-                to="/menu"
+              <a
+                href={callUrl}
                 className="btn-accent flex items-center justify-center gap-3 text-xl group"
               >
-                Explore Menu
-                <ArrowRight size={24} className="group-hover:translate-x-1 transition-transform" />
-              </Link>
+                <Phone size={24} className="group-hover:rotate-12 transition-transform" />
+                Call Now
+              </a>
             </div>
 
             <div className="flex flex-wrap gap-8 items-center pt-8 border-t border-ink/10">
               {[
-                { label: '30+ Years', sub: 'Legacy' },
+                { label: '30+ Minutes', sub: 'Hot Delivery' },
                 { label: '100% Halal', sub: 'Certified' },
-                { label: '45 Mins', sub: 'Delivery' }
+                { label: 'Rs. 60', sub: 'Value Start' }
               ].map((stat) => (
                 <div key={stat.label}>
                   <p className="text-2xl font-serif font-black text-primary">{stat.label}</p>
@@ -97,15 +89,15 @@ export default function Hero() {
           >
             <div className="relative aspect-square rounded-[40px] overflow-hidden shadow-2xl border-8 border-white">
               <img
-                src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&q=80&w=1200"
-                alt="Signature Chicken Malai Handi"
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&q=80&w=1200"
+                alt="Fresh Shawarma and Paratha Roll"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
               <div className="absolute bottom-8 left-8 text-white">
-                <p className="text-xs font-bold uppercase tracking-widest mb-2 text-accent">Signature Dish</p>
-                <h3 className="text-3xl font-serif font-black">Chicken Malai Handi</h3>
+                <p className="text-xs font-bold uppercase tracking-widest mb-2 text-accent">Fresh & Hot</p>
+                <h3 className="text-3xl font-serif font-black">Shawarma & Rolls</h3>
               </div>
             </div>
 

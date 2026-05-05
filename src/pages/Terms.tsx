@@ -5,8 +5,8 @@ export default function Terms() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Terms & Conditions | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Read our terms and conditions for ordering food directly from Shah Jee Restaurant." />
+        <title>Terms & Conditions | Shawarma Channel Lahore</title>
+        <meta name="description" content="Read our terms and conditions for ordering food directly from Shawarma Channel Lahore." />
       </Helmet>
       
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -44,7 +44,7 @@ export default function Terms() {
             <h2 className="text-2xl font-serif font-black text-primary mb-4">3. Delivery Policy</h2>
             <p>
               Delivery times are estimates and may vary based on traffic, weather, and kitchen load. 
-              Delivery charges may apply depending on your location in Karachi.
+              Delivery charges may apply depending on your location in Lahore.
             </p>
           </section>
 

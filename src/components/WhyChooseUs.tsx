@@ -61,7 +61,7 @@ export default function WhyChooseUs() {
             viewport={{ once: true }}
             className="text-accent font-bold uppercase tracking-[0.2em] text-xs mb-4 block"
           >
-            The Shah Jee Difference
+            The Shawarma Channel Difference
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -79,7 +79,7 @@ export default function WhyChooseUs() {
             transition={{ delay: 0.2 }}
             className="text-lg text-gray-600"
           >
-            We don't just serve food; we serve memories. Discover why we've been Karachi's favorite for over three decades.
+            We don't just serve food; we serve bold shawarma flavors. Discover why Lahore loves our quick, direct-order kitchen for fresh rolls and crispy fries.
           </motion.p>
         </div>
 

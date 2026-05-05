@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { MessageSquare, Menu, X } from 'lucide-react';
 import { useState } from 'react';
-import { WHATSAPP_NUMBER } from '../constants';
+import { WHATSAPP_NUMBER, PHONE_NUMBER } from '../constants';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,9 +10,7 @@ export default function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'Menu', path: '/menu' },
     { name: 'Deals', path: '/deals' },
-    { name: 'Gallery', path: '/gallery' },
     { name: 'About', path: '/about' },
-    { name: 'Blog', path: '/blog' },
     { name: 'Contact', path: '/contact' },
   ];
 
@@ -25,7 +23,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <span className="text-2xl font-serif font-black text-primary tracking-tighter">
-              SHAH JEE<span className="text-accent">.</span>
+              SHAWARMA <span className="text-accent">CHANNEL</span>
             </span>
           </Link>
 
@@ -40,15 +38,23 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-[#25D366] text-white px-5 py-2.5 rounded-full font-bold flex items-center gap-2 text-sm hover:scale-105 transition-transform"
-            >
-              <MessageSquare size={18} />
-              Order on WhatsApp
-            </a>
+            <div className="flex gap-3">
+              <a
+                href={`tel:${PHONE_NUMBER}`}
+                className="bg-[#2B2D31] text-white px-5 py-2.5 rounded-full font-bold text-sm hover:scale-105 transition-transform"
+              >
+                Call Now
+              </a>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-accent text-white px-5 py-2.5 rounded-full font-bold flex items-center gap-2 text-sm hover:scale-105 transition-transform"
+              >
+                <MessageSquare size={18} />
+                Order Now
+              </a>
+            </div>
           </div>
 
           {/* Mobile Menu Button */}

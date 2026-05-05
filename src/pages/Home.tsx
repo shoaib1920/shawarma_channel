@@ -15,26 +15,26 @@ export default function Home() {
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "Restaurant",
-    "name": "Shah Jee Restaurant",
-    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&q=80&w=800",
+    "name": "Shawarma Channel",
+    "image": "https://i.ytimg.com/vi/x4DZVIZI2I8/maxresdefault.jpg",
     "url": window.location.origin,
     "telephone": PHONE_NUMBER,
     "address": {
       "@type": "PostalAddress",
       "streetAddress": ADDRESS,
-      "addressLocality": "Karachi",
-      "addressRegion": "Sindh",
+      "addressLocality": "Lahore",
+      "addressRegion": "Punjab",
       "addressCountry": "PK"
     },
-    "servesCuisine": ["Pakistani", "BBQ", "Chinese"],
-    "priceRange": "Rs. 60 - Rs. 4,200"
+    "servesCuisine": ["Shawarma", "Fast Food", "Pakistani"],
+    "priceRange": "Rs. 40 - Rs. 550"
   };
 
   return (
     <main>
       <Helmet>
-        <title>Shah Jee Restaurant Karachi | Best Pakistani BBQ & Karahi</title>
-        <meta name="description" content="Authentic Pakistani food in Karachi. Order Malai Boti, Karahi, Keema Fry & more directly on WhatsApp. No app commission, just great food." />
+        <title>Shawarma Channel Lahore | Fresh Shawarma & Paratha Rolls</title>
+        <meta name="description" content="Shawarma Channel serves fresh shawarma, zinger rolls, quesadillas and fries in Lahore. Order direct on WhatsApp or visit us on Main Mohlanwal Road." />
         <script type="application/ld+json">
           {JSON.stringify(schemaMarkup)}
         </script>
@@ -56,8 +56,8 @@ export default function Home() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-4xl md:text-6xl font-serif font-black mb-8 leading-tight">
-              Hungry Right Now? <br />
-              Order in 60 Seconds on WhatsApp 🍽️
+              Ready for a Quick Bite? <br />
+              Order Shawarma & Rolls in Lahore
             </h2>
             <a
               href={whatsappUrl}
@@ -66,7 +66,7 @@ export default function Home() {
               className="inline-flex items-center gap-3 bg-white text-action px-10 py-5 rounded-2xl font-black text-xl hover:scale-105 transition-transform shadow-2xl"
             >
               <MessageSquare size={28} />
-              Open WhatsApp & Order NOW
+              Order Now on WhatsApp
             </a>
           </motion.div>
         </div>

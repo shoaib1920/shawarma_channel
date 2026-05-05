@@ -7,8 +7,8 @@ export default function DealsPage() {
   return (
     <main className="min-h-screen bg-paper py-20">
       <Helmet>
-        <title>Special Offers & Deals | Shah Jee Restaurant Karachi</title>
-        <meta name="description" content="Best food deals in Karachi. Save on BBQ, Karahi, and family platters by ordering directly from Shah Jee Restaurant." />
+        <title>Special Offers & Deals | Shawarma Channel Lahore</title>
+        <meta name="description" content="Best shawarma deals in Lahore. Save on zinger rolls, quesadillas, and combo bundles by ordering directly from Shawarma Channel." />
       </Helmet>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -18,14 +18,14 @@ export default function DealsPage() {
             transition={{ duration: 0.6 }}
           >
             <span className="text-accent font-bold uppercase tracking-widest text-xs mb-4 block">
-              Best Food Deals in Karachi
+              Best Shawarma Deals in Lahore
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-black text-primary mb-6">
               Special Offers
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Exclusive food deals only available on direct order from Shah Jee Restaurant Karachi. 
-              Family deals, BBQ combos and more — order on WhatsApp.
+              Exclusive shawarma bundles only available when you order directly from Shawarma Channel Lahore. 
+              Specials, combos and roll deals — order on WhatsApp.
             </p>
           </motion.div>
         </div>
@@ -42,7 +42,7 @@ export default function DealsPage() {
             >
               <div className="md:w-1/2 aspect-square md:aspect-auto relative">
                 <img
-                  src={`https://picsum.photos/seed/${deal.id}/800/800`}
+                  src="https://images.deliveryhero.io/image/fd-pk/LH/t1uh-listing.jpg"
                   alt={deal.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   referrerPolicy="no-referrer"
